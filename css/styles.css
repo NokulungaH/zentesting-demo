@@ -391,3 +391,15 @@ fieldset.field { border: 0; padding: 0; }
 .enquiry-form .btn { justify-self: start; cursor: pointer; font: inherit; font-weight: 600; }
 .enquiry-form .btn:disabled { opacity: 0.6; cursor: wait; }
 .form-alt { margin-top: 1.5rem; }
+
+/* ---------- Demo store feature ---------- */
+.demo-feature {
+  display: grid; gap: 0; background: var(--color-surface); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden; margin-bottom: 1.5rem;
+}
+@media (min-width: 860px) { .demo-feature { grid-template-columns: 1.2fr 1fr; align-items: center; } }
+.demo-feature-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.demo-feature-body { padding: clamp(1.25rem, 4vw, 2.5rem); }
+.demo-feature-body h3 { font-size: 1.6rem; margin: 0.25rem 0 0.75rem; }
+.demo-feature-body > p:not(.project-type) { color: var(--color-muted); }
+.demo-feature .hero-actions { margin-top: 1.25rem; flex-wrap: wrap; }
