@@ -1,8 +1,12 @@
-# CLAUDE.md: Prospect demo site
+# CLAUDE.md: Zentesting website (LIVE)
 
-This repo is a **concept/demo website** built for a potential client. It is hosted on
-GitHub Pages so the prospect can view it at a shareable link. Read this file fully
-before making changes.
+**Status: live since 2026-12-15** at https://nokulungah.github.io/zentesting-demo/ .
+This is Zentesting's own public business site, not a prospect demo. The demo banner and
+`noindex` were removed on going live; the "Honesty rules" below still apply in full.
+When a custom domain is bought, update the canonical URL, `og:url`, `robots.txt` and
+`sitemap.xml`.
+
+This repo started from the prospect-demo template. Read this file fully before making changes.
 
 ## Project facts (fill these in for each prospect)
 

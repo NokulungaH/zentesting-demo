@@ -1,3 +1,4 @@
-# DEMO SITE: block all crawling. Replace when the site goes live.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://nokulungah.github.io/zentesting-demo/sitemap.xml
