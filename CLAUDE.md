@@ -8,7 +8,7 @@ before making changes.
 
 - **Business name:** Zentesting (owner's own web studio; no public web presence found as of 2026-12-15)
 - **Industry / what they do:** Website and web app design, development, testing/QA, hosting setup and care plans
-- **Location / service area:** TODO (confirm with owner)
+- **Location / service area:** Durban, South Africa; serves customers anywhere
 - **Phone / email to display:** dudahlongwa@live.com, 079 620 9605 (tel:+27796209605)
 - **Brand colors:** No existing brand; derived palette: ink #0f1f2a, teal #0b7a66, mint accent #5fd3b4, light #f7faf9
 - **Tone:** Calm, clear, trustworthy; plain language for non-technical startup founders. Do not mention AI tooling in site copy (owner's choice).
