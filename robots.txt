@@ -1,4 +1,4 @@
+# HIDDEN: owner asked to keep the site out of search engines for now.
+# To go public: Allow: / and add the Sitemap line back.
 User-agent: *
-Allow: /
-
-Sitemap: https://nokulungah.github.io/zentesting-demo/sitemap.xml
+Disallow: /

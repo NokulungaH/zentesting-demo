@@ -1,6 +1,6 @@
-# CLAUDE.md: Zentesting website (LIVE)
+# CLAUDE.md: Zentesting website (online, hidden from search)
 
-**Status: live since 2026-12-15** at https://nokulungah.github.io/zentesting-demo/ .
+**Status: online but HIDDEN from search engines (owner request, 2026-12-15).** To go public: remove the `noindex` meta in `index.html` and restore `robots.txt` to `Allow: /` with the Sitemap line. Was made public at https://nokulungah.github.io/zentesting-demo/ .
 This is Zentesting's own public business site, not a prospect demo. The demo banner and
 `noindex` were removed on going live; the "Honesty rules" below still apply in full.
 When a custom domain is bought, update the canonical URL, `og:url`, `og:image`, the JSON-LD
