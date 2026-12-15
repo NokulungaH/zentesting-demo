@@ -118,7 +118,7 @@ address { font-style: normal; margin-bottom: 1.5rem; }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar::before { transform: translateY(7px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar::after { transform: translateY(-7px) rotate(-45deg); }
 
-@media (max-width: 760px) {
+@media (max-width: 940px) {
   .nav-toggle { display: block; }
   .site-nav {
     position: absolute; inset: 100% 0 auto 0;
