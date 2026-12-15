@@ -6,13 +6,14 @@ before making changes.
 
 ## Project facts (fill these in for each prospect)
 
-- **Business name:** TODO
-- **Industry / what they do:** TODO
-- **Location / service area:** TODO
-- **Phone / email to display:** TODO (use the business's public details only)
-- **Brand colors:** TODO (hex values; otherwise derive a palette from their logo or storefront)
-- **Tone:** TODO (e.g. warm and local, premium, playful, no-nonsense)
-- **Key goal of the site:** TODO (e.g. get calls, book appointments, show menu)
+- **Business name:** Zentesting (owner's own web studio; no public web presence found as of 2026-12-15)
+- **Industry / what they do:** Website and web app design, development, testing/QA, hosting setup and care plans
+- **Location / service area:** TODO (confirm with owner)
+- **Phone / email to display:** TODO (placeholders in the contact section)
+- **Brand colors:** No existing brand; derived palette: ink #0f1f2a, teal #0b7a66, mint accent #5fd3b4, light #f7faf9
+- **Tone:** Calm, clear, trustworthy; plain language for non-technical startup founders. Do not mention AI tooling in site copy (owner's choice).
+- **Key goal of the site:** Get startups and small businesses to pick a fixed-price package or book a free call
+- **Open items:** package prices, turnaround times, contact details, real portfolio projects (with client permission). Note: "Zentester" is an existing AI testing product by Zencoder; check for name confusion before trademark/domain spend.
 
 ## Tech rules
 
