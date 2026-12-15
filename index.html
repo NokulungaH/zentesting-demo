@@ -123,33 +123,82 @@
       </div>
     </section>
 
-    <!-- PROCESS -->
+    <!-- PROCESS: customer timeline. Durations follow RULE-09/RULE-10 in the BRD -->
     <section class="section section-alt" id="process">
-      <div class="container">
-        <div class="section-head">
+      <div class="container timeline-wrap">
+        <div class="timeline-intro">
           <p class="eyebrow">How it works</p>
-          <h2>A calm, clear process. No surprises.</h2>
+          <h2>From first hello to your website live</h2>
+          <p class="muted">A calm, clear process with no surprises. Here's exactly what happens, and when.</p>
+
+          <div class="plan-toggle" role="group" aria-label="Show the timeline for a package" hidden>
+            <button type="button" class="toggle-btn" data-plan="launch" aria-pressed="true">Launch</button>
+            <button type="button" class="toggle-btn" data-plan="growth" aria-pressed="false">Growth</button>
+          </div>
+
+          <dl class="glance">
+            <div><dt>We reply</dt><dd>Within 1 working day</dd></div>
+            <div><dt>Build to launch</dt><dd><span class="dur" data-launch="5 working days" data-growth="10 working days">5 working days (Launch) or 10 (Growth)</span>, once we have your content</dd></div>
+            <div><dt>Changes included</dt><dd><span class="dur" data-launch="1 round" data-growth="2 rounds">1 round (Launch) or 2 (Growth)</span></dd></div>
+            <div><dt>Payment</dt><dd>50% to start, 50% before go-live</dd></div>
+          </dl>
         </div>
-        <ol class="steps">
-          <li class="step reveal">
-            <h3>Discover</h3>
-            <p>A free call to understand your business, your customers and what the site needs to do.</p>
+
+        <ol class="timeline">
+          <li class="timeline-phase">Getting started</li>
+          <li class="tl-step reveal">
+            <span class="tl-when">Day 1</span>
+            <h3>Get in touch</h3>
+            <p>Email or call us and tell us a little about your business.</p>
           </li>
-          <li class="step reveal">
-            <h3>Plan &amp; design</h3>
-            <p>You get a written scope, a fixed quote and a design preview before any build starts.</p>
+          <li class="tl-step reveal">
+            <span class="tl-when">We reply within 1 working day</span>
+            <h3>Free call</h3>
+            <p>A short chat about your goals, the pages you need and the content you already have.</p>
           </li>
-          <li class="step reveal">
-            <h3>Build</h3>
-            <p>Built in small steps, with a live preview link so you can see progress and give feedback.</p>
+          <li class="tl-step reveal">
+            <span class="tl-when">After the call</span>
+            <h3>Your scope and fixed quote</h3>
+            <p>A written plan with the price, what's included and your timeline. No surprise costs later.</p>
           </li>
-          <li class="step reveal">
-            <h3>Test</h3>
-            <p>Every page is checked on real screen sizes for speed, broken links, accessibility and security.</p>
+          <li class="tl-step reveal">
+            <span class="tl-when">When you're ready</span>
+            <h3>Pay the deposit</h3>
+            <p>A 50% deposit books your spot and starts the work.</p>
           </li>
-          <li class="step reveal">
-            <h3>Launch &amp; hand over</h3>
-            <p>We go live on your domain and give you the logins, the code and a simple guide.</p>
+          <li class="tl-step reveal">
+            <span class="tl-when tl-when-accent">The clock starts here</span>
+            <h3>Send your content</h3>
+            <p>Your words, logo and photos. Not sure what to write? We'll help you shape it.</p>
+          </li>
+
+          <li class="timeline-phase">Building your site</li>
+          <li class="tl-step reveal">
+            <h3>Design and build</h3>
+            <p>We build your site and send you a private preview link to look at on your phone or computer.</p>
+          </li>
+          <li class="tl-step reveal">
+            <h3>Your feedback</h3>
+            <p>Tell us what to change. Your package includes <span class="dur" data-launch="1 round" data-growth="2 rounds">1 round (Launch) or 2 (Growth)</span> of changes. Quick feedback keeps you on schedule.</p>
+          </li>
+          <li class="tl-step reveal">
+            <h3>Testing</h3>
+            <p>We check every page on phones, tablets and computers: speed, links, forms, accessibility and security.</p>
+          </li>
+
+          <li class="timeline-phase">Going live</li>
+          <li class="tl-step reveal">
+            <h3>Approve and pay the balance</h3>
+            <p>Happy with your site? Pay the remaining 50% and we get it ready to launch.</p>
+          </li>
+          <li class="tl-step reveal">
+            <span class="tl-when tl-when-accent"><span class="dur" data-launch="About 5 working days after your content" data-growth="About 10 working days after your content">About 5 (Launch) or 10 (Growth) working days after your content</span></span>
+            <h3>Go live</h3>
+            <p>Your site goes live on your own domain, secured with HTTPS.</p>
+          </li>
+          <li class="tl-step tl-step-final reveal">
+            <h3>Handover</h3>
+            <p>You get a simple guide, your logins and full ownership of your website.</p>
           </li>
         </ol>
       </div>

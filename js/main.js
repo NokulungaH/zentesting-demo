@@ -47,3 +47,17 @@ if ('IntersectionObserver' in window) {
 } else {
   revealEls.forEach((el) => el.classList.add('is-visible'));
 }
+
+// Timeline: Launch / Growth toggle swaps durations shown in .dur spans
+const toggleBtns = document.querySelectorAll('.toggle-btn');
+const durs = document.querySelectorAll('.dur');
+const showPlan = (plan) => {
+  toggleBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.plan === plan)));
+  durs.forEach((d) => { d.textContent = d.dataset[plan]; });
+};
+if (toggleBtns.length) {
+  toggleBtns.forEach((b) => b.addEventListener('click', () => showPlan(b.dataset.plan)));
+  const pt = document.querySelector('.plan-toggle');
+  if (pt) pt.hidden = false;
+  showPlan('launch');
+}
