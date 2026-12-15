@@ -278,3 +278,4 @@ address { font-style: normal; margin-bottom: 1.5rem; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn { transition: none; }
 }
+.price-term { display: block; font-family: var(--font-body); font-size: 0.85rem; font-weight: 500; color: var(--color-muted); }
