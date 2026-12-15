@@ -2,18 +2,19 @@
    THEME: change these per client. Everything else reads from them.
    ========================================================== */
 :root {
-  --color-bg: #fbf8f3;
+  --color-bg: #f7faf9;
   --color-surface: #ffffff;
-  --color-alt: #f1ebe1;
-  --color-text: #1f1b16;
-  --color-muted: #6b6258;
-  --color-primary: #b4532a;       /* buttons, links, accents */
-  --color-primary-dark: #8f3f1d;
+  --color-alt: #e9f2ef;
+  --color-text: #0f1f2a;
+  --color-muted: #4f5f68;
+  --color-primary: #0b7a66;       /* buttons, links, accents */
+  --color-primary-dark: #075c4d;
   --color-on-primary: #ffffff;
-  --color-dark: #1f1b16;          /* CTA band and footer */
-  --color-on-dark: #fbf8f3;
+  --color-accent: #5fd3b4;        /* ticks and highlights on dark */
+  --color-dark: #0f1f2a;          /* CTA band and footer */
+  --color-on-dark: #f2f7f6;
 
-  --font-heading: "Fraunces", Georgia, serif;
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
 
   --radius: 14px;
@@ -178,6 +179,89 @@ address { font-style: normal; margin-bottom: 1.5rem; }
 .hero-media .placeholder-img { aspect-ratio: 5 / 4; }
 .gallery .placeholder-img { aspect-ratio: 1; }
 .placeholder-img.map { aspect-ratio: 4 / 3; }
+
+/* ---------- Zentesting components ---------- */
+.logo { display: inline-flex; align-items: center; gap: 0.5rem; letter-spacing: -0.02em; }
+.logo-mark {
+  display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 8px;
+  background: var(--color-primary); color: var(--color-on-primary); font-size: 1.1rem; line-height: 1;
+}
+
+.checklist-card {
+  background: var(--color-dark); color: var(--color-on-dark);
+  border-radius: calc(var(--radius) + 6px); padding: clamp(1.5rem, 4vw, 2.25rem);
+  box-shadow: 0 24px 60px rgb(15 31 42 / 0.22);
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; font-size: 0.95rem;
+}
+.checklist-title { font-weight: 700; color: var(--color-accent); margin-bottom: 1.25rem; letter-spacing: 0.04em; }
+.checklist-card ul { list-style: none; margin: 0 0 1.25rem; padding: 0; display: grid; gap: 0.8rem; }
+.checklist-card li { display: flex; gap: 0.75rem; align-items: flex-start; }
+.tick {
+  flex: none; width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; border-radius: 50%;
+  background: var(--color-accent); position: relative;
+}
+.tick::after {
+  content: ""; position: absolute; left: 0.42rem; top: 0.22rem; width: 0.3rem; height: 0.6rem;
+  border: solid var(--color-dark); border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.checklist-status {
+  margin: 0; padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / 0.12);
+  color: color-mix(in srgb, var(--color-on-dark) 75%, transparent);
+}
+
+.card-icon { display: block; font-family: var(--font-heading); font-weight: 700; color: var(--color-primary); margin-bottom: 0.75rem; }
+
+.steps {
+  list-style: none; margin: 0; padding: 0; counter-reset: step;
+  display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+}
+.step { counter-increment: step; padding-top: 1.25rem; border-top: 3px solid var(--color-primary); }
+.step::before {
+  content: "Step " counter(step); display: block; font-size: 0.8rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-muted); margin-bottom: 0.4rem;
+}
+.step h3 { font-size: 1.15rem; }
+.step p { margin: 0; color: var(--color-muted); }
+
+.pricing { display: grid; gap: 1.25rem; align-items: stretch; }
+@media (min-width: 880px) { .pricing { grid-template-columns: repeat(3, 1fr); } }
+.plan {
+  background: var(--color-surface); border-radius: var(--radius); padding: 2rem;
+  box-shadow: var(--shadow); display: flex; flex-direction: column;
+  border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
+}
+.plan-featured { border: 2px solid var(--color-primary); }
+.plan-badge {
+  align-self: flex-start; background: var(--color-primary); color: var(--color-on-primary);
+  font-size: 0.75rem; font-weight: 600; padding: 0.25rem 0.7rem; border-radius: 999px; margin-bottom: 0.75rem;
+}
+.plan-for { color: var(--color-muted); }
+.price { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; margin-bottom: 1.25rem; }
+.plan ul { margin: 0 0 1.75rem; padding: 0; list-style: none; display: grid; gap: 0.55rem; flex: 1; align-content: start; }
+.plan li { padding-left: 1.6rem; position: relative; }
+.plan li::before {
+  content: ""; position: absolute; left: 0.2rem; top: 0.35rem; width: 0.35rem; height: 0.7rem;
+  border: solid var(--color-primary); border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+.plan .btn { text-align: center; }
+.pricing-note { margin-top: 1.5rem; font-size: 0.95rem; }
+
+#work .gallery { grid-template-columns: 1fr; }
+@media (min-width: 700px) { #work .gallery { grid-template-columns: repeat(3, 1fr); } }
+#work .placeholder-img {
+  aspect-ratio: 4 / 3;
+  background: repeating-linear-gradient(45deg, var(--color-surface) 0 12px, color-mix(in srgb, var(--color-alt) 60%, var(--color-surface)) 12px 24px);
+}
+
+.faq-wrap { max-width: 48rem; }
+.faq { display: grid; gap: 0.75rem; }
+.faq details {
+  background: var(--color-surface); border-radius: var(--radius); padding: 1.1rem 1.4rem;
+  border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
+}
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details[open] summary { margin-bottom: 0.6rem; }
+.faq details p { margin: 0; color: var(--color-muted); }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--color-dark); color: var(--color-on-dark); border-top: 1px solid rgb(255 255 255 / 0.08); }
