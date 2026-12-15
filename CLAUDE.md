@@ -3,8 +3,17 @@
 **Status: live since 2026-12-15** at https://nokulungah.github.io/zentesting-demo/ .
 This is Zentesting's own public business site, not a prospect demo. The demo banner and
 `noindex` were removed on going live; the "Honesty rules" below still apply in full.
-When a custom domain is bought, update the canonical URL, `og:url`, `robots.txt` and
-`sitemap.xml`.
+When a custom domain is bought, update the canonical URL, `og:url`, `og:image`, the JSON-LD
+business details in `index.html`, `robots.txt`, `sitemap.xml`, and the `<base href>` in
+`404.html` (change it to `/`).
+
+**Enquiry form (`enquire.html`, `privacy.html`, `js/enquire.js`): built but NOT switched on.**
+To switch it on: put the Formspree form ID in place of `YOUR_FORM_ID`, have the privacy and
+consent wording checked by a POPIA adviser, remove `noindex` from both pages, point the
+"Start a project" buttons at `enquire.html`, and add both pages to `sitemap.xml`.
+Until then the form shows the email and phone number instead of sending.
+
+About section facts come from the owner's public QA portfolio; keep employer names off.
 
 This repo started from the prospect-demo template. Read this file fully before making changes.
 

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start a project | Zentesting</title>
+  <meta name="description" content="Tell Zentesting about your business and website. We reply within 1 working day.">
+  <!-- NOT YET LIVE: remove noindex and link this page once the Formspree form ID is set
+       and the privacy wording has been checked. -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Zentesting home"><span class="logo-mark" aria-hidden="true">z</span>zentesting</a>
+      <a class="btn btn-small btn-ghost" href="index.html#packages">See packages</a>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container form-page">
+      <div class="section-head">
+        <p class="eyebrow">Start a project</p>
+        <h1>Tell us about your business</h1>
+        <p class="lead">It takes about 5 minutes. We'll reply within 1 working day to set up a free call.</p>
+      </div>
+
+      <!-- Replace YOUR_FORM_ID with the Formspree form ID to switch the form on -->
+      <form class="enquiry-form" id="enquiry-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="business">Business name <span class="req">(required)</span></label>
+            <input id="business" name="business" type="text" required minlength="2" maxlength="100" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="contact">Your name <span class="req">(required)</span></label>
+            <input id="contact" name="contact" type="text" required minlength="2" maxlength="100" autocomplete="name">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email <span class="req">(required)</span></label>
+            <input id="email" name="email" type="email" required maxlength="200" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="phone">Phone <span class="req">(required)</span></label>
+            <input id="phone" name="phone" type="tel" required pattern="[+0-9 \(\)\-]{9,20}" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="about">What does your business do? <span class="req">(required)</span></label>
+          <textarea id="about" name="about" rows="3" required maxlength="1000"></textarea>
+        </div>
+        <div class="field">
+          <label for="goals">What should your website help you do? <span class="req">(required)</span></label>
+          <textarea id="goals" name="goals" rows="3" required maxlength="1000" aria-describedby="goals-hint"></textarea>
+          <p class="hint" id="goals-hint">For example: get more calls, take bookings, show your work.</p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Which package are you interested in? <span class="req">(required)</span></legend>
+          <div class="choices">
+            <label><input type="radio" name="package" value="Launch" required> Launch (R1 500)</label>
+            <label><input type="radio" name="package" value="Growth"> Growth (R3 500)</label>
+            <label><input type="radio" name="package" value="Build"> Build (from R8 000)</label>
+            <label><input type="radio" name="package" value="Not sure"> Not sure yet</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="pages">Which pages do you need?</label>
+          <textarea id="pages" name="pages" rows="2" maxlength="500" aria-describedby="pages-hint"></textarea>
+          <p class="hint" id="pages-hint">For example: home, services, about, contact.</p>
+        </div>
+
+        <div class="field-row">
+          <fieldset class="field">
+            <legend>Is your content ready? <span class="req">(required)</span></legend>
+            <div class="choices">
+              <label><input type="radio" name="content" value="Ready" required> Yes, words and photos are ready</label>
+              <label><input type="radio" name="content" value="Partly ready"> Partly ready</label>
+              <label><input type="radio" name="content" value="Need help"> I need help with it</label>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Do you have a domain name? <span class="req">(required)</span></legend>
+            <div class="choices">
+              <label><input type="radio" name="domain" value="Have one" required> Yes, I have one</label>
+              <label><input type="radio" name="domain" value="Need one"> No, I need one</label>
+              <label><input type="radio" name="domain" value="Not sure"> Not sure</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="field">
+          <label for="style">Any colours, styles or websites you like?</label>
+          <textarea id="style" name="style" rows="2" maxlength="500"></textarea>
+        </div>
+
+        <!-- Spam trap: people never see or fill this -->
+        <div class="visually-hidden" aria-hidden="true">
+          <label for="gotcha">Leave this empty</label>
+          <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="field consent">
+          <label class="consent-label">
+            <input type="checkbox" id="consent" name="consent" value="yes" required>
+            <span>I agree that Zentesting may use these details to reply to my enquiry and prepare a quote. My details are sent through Formspree, a service that processes data outside South Africa, and are kept for up to 12 months after my project ends. I can ask to see or delete them at any time by emailing Zentesting. <a href="privacy.html">Read the privacy notice</a>.</span>
+          </label>
+        </div>
+
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <button class="btn" type="submit">Send my details</button>
+      </form>
+
+      <p class="form-alt muted">Prefer to talk? Email <a href="mailto:dudahlongwa@live.com">dudahlongwa@live.com</a> or call <a href="tel:+27796209605">079 620 9605</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Zentesting · Durban, South Africa</p>
+      <p class="muted"><a href="privacy.html">Privacy notice</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/enquire.js" defer></script>
+</body>
+</html>
