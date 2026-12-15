@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GitHub Pages shows this page for any missing address, at any depth, so asset
+       paths resolve from the site root. Change to "/" when a custom domain is used. -->
+  <base href="/zentesting-demo/">
+  <title>Page not found | Zentesting</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="./" aria-label="Zentesting home"><span class="logo-mark" aria-hidden="true">z</span>zentesting</a>
+    </div>
+  </header>
+
+  <main id="main" class="section not-found">
+    <div class="container">
+      <div class="checklist-card not-found-card">
+        <p class="checklist-title">Link check</p>
+        <p class="not-found-code">404</p>
+        <p class="checklist-status">This page doesn't exist. Not even we could test it.</p>
+      </div>
+      <h1>We couldn't find that page.</h1>
+      <p class="lead">The link may be old or mistyped. Everything you need is on the home page.</p>
+      <div class="hero-actions">
+        <a class="btn" href="./">Go to the home page</a>
+        <a class="btn btn-ghost" href="./#contact">Contact us</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Zentesting · Durban, South Africa</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

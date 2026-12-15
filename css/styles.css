@@ -330,3 +330,64 @@ address { font-style: normal; margin-bottom: 1.5rem; }
 }
 .tl-when-accent { background: var(--color-primary); color: var(--color-on-primary); }
 .tl-step-final { border: 2px solid var(--color-primary); }
+
+/* ---------- About ---------- */
+.about { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 860px) { .about { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 4rem; } }
+.about-card {
+  background: var(--color-dark); color: var(--color-on-dark); border-radius: calc(var(--radius) + 6px);
+  padding: 2.5rem 2rem; text-align: center; box-shadow: 0 24px 60px rgb(15 31 42 / 0.18);
+}
+.about-monogram {
+  display: inline-grid; place-items: center; width: 6.5rem; height: 6.5rem; border-radius: 50%;
+  background: var(--color-primary); color: var(--color-on-primary);
+  font-family: var(--font-heading); font-weight: 700; font-size: 2.2rem; margin-bottom: 1.25rem;
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--color-accent) 35%, transparent);
+}
+.about-name { font-family: var(--font-heading); font-weight: 700; font-size: 1.35rem; margin: 0 0 0.25rem; }
+.about-role { margin: 0; color: var(--color-accent); font-weight: 600; font-size: 0.95rem; }
+.about-text > p:not(.eyebrow) { color: var(--color-muted); }
+.credentials { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
+.credentials li { position: relative; padding-left: 1.75rem; font-weight: 500; }
+.credentials li::before {
+  content: ""; position: absolute; left: 0.25rem; top: 0.3rem; width: 0.4rem; height: 0.75rem;
+  border: solid var(--color-primary); border-width: 0 2px 2px 0; transform: rotate(45deg);
+}
+
+/* ---------- 404 page ---------- */
+.not-found .container { max-width: 40rem; text-align: center; }
+.not-found .lead { margin-inline: auto; }
+.not-found .hero-actions { justify-content: center; }
+.not-found-card { max-width: 22rem; margin: 0 auto 2.5rem; text-align: left; }
+.not-found-code { font-family: var(--font-heading); font-size: 4rem; font-weight: 700; line-height: 1; margin: 0 0 1rem; color: var(--color-accent); }
+
+/* ---------- Enquiry form and text pages ---------- */
+.form-page, .prose { max-width: 46rem; }
+.prose h2 { font-size: 1.35rem; margin-top: 2rem; }
+.enquiry-form { display: grid; gap: 1.25rem; background: var(--color-surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(1.25rem, 4vw, 2.25rem); }
+.field-row { display: grid; gap: 1.25rem; }
+@media (min-width: 640px) { .field-row { grid-template-columns: 1fr 1fr; } }
+.field { display: grid; gap: 0.4rem; margin: 0; }
+fieldset.field { border: 0; padding: 0; }
+.field label, .field legend { font-weight: 600; padding: 0; }
+.req { font-weight: 400; color: var(--color-muted); font-size: 0.9rem; }
+.field input[type="text"], .field input[type="email"], .field input[type="tel"], .field textarea {
+  font: inherit; color: var(--color-text); background: var(--color-bg); width: 100%;
+  border: 1.5px solid color-mix(in srgb, var(--color-text) 22%, transparent); border-radius: 10px; padding: 0.7rem 0.85rem;
+}
+.field input:focus-visible, .field textarea:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 1px; border-color: var(--color-primary); }
+.field textarea { resize: vertical; }
+.hint { margin: 0; font-size: 0.9rem; color: var(--color-muted); }
+.choices { display: grid; gap: 0.45rem; margin-top: 0.35rem; }
+.choices label, .consent-label { font-weight: 400; display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer; }
+.choices input, .consent-label input { width: 1.15rem; height: 1.15rem; margin-top: 0.25rem; accent-color: var(--color-primary); flex: none; }
+.consent-label span { font-size: 0.95rem; color: var(--color-muted); }
+.has-error input[type="text"], .has-error input[type="email"], .has-error input[type="tel"], .has-error textarea { border-color: #b3261e; }
+.error { margin: 0; color: #b3261e; font-size: 0.9rem; font-weight: 600; }
+.form-status { margin: 0; font-weight: 600; }
+.form-status:empty { display: none; }
+.form-status.is-error { color: #b3261e; }
+.form-status.is-success { color: var(--color-primary-dark); }
+.enquiry-form .btn { justify-self: start; cursor: pointer; font: inherit; font-weight: 600; }
+.enquiry-form .btn:disabled { opacity: 0.6; cursor: wait; }
+.form-alt { margin-top: 1.5rem; }
